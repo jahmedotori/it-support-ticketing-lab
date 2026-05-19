@@ -1,6 +1,8 @@
 # it-support-ticketing-lab
-## Part 2: Helpdesk Automation & SLA Rules
-Demonstrating backend administrative capability by designing operational triage matrices and automated escalation pathways.
+# Enterprise IT Helpdesk & Ticketing Automation Lab & SLA Rules (Zoho Desk)
+
+## Project Overview
+This lab documents the architectural setup, automation design, and lifecycle management of an enterprise IT Support Helpdesk built within Zoho Desk. It serves as practical proof of Tier 1-3 support triage, SLA enforcement, and technical client communication. By simulating real-world enterprise incident management workflows, this project demonstrates immediate readiness to manage, resolve, and document corporate IT support requests.
 
 **Automated Category-Based Agent Assignment Configuration:**
 ![Zoho Desk Assignment Automation](images/automation_01_assignment_rules.png)
@@ -24,3 +26,5 @@ Demonstrating end-to-end user communication, troubleshooting documentation, and 
 **Case Study 3: Access Control & IAM Update (Tier 3 Security):**
 ![Elena Rostova Access Resolution Log](images/lifecycle_01_elena_security_fix.png)
 ![Elena Rostova Access Resolution Log](images/lifecycle_02_elena_security_fix.png)
+
+## Key Skills Demonstrated * **IT Service Management (ITSM):** Operating helpdesk systems utilizing foundational ITIL incident lifecycle structures (New $\rightarrow$ In Progress $\rightarrow$ Closed). * **Workflow Automation Design:** Creating conditional routing statements, automated ticket queues, and custom ingestion metrics. * **SLA Compliance & Enforcement:** Designing, measuring, and tracking automated deadline matrices and technical escalation pathways. * **Cross-Functional Communication:** Translating deeply technical root-cause analyses into polite, universal, client-facing resolution text. * **Identity & Access Management (IAM):** Administering granular directory folder permissions and implementing least-privilege security boundaries. * **Network & Systems Triage:** Diagnosing real-time local network pathways, DNS translation faults, and virtualization hardware conflicts.
