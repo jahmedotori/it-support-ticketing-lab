@@ -15,12 +15,12 @@ Demonstrating end-to-end user communication, troubleshooting documentation, and 
 
 **Case Study 1: Resolving Local Virtualization Display Faults (Tier 1/2):**
 ![Sarah Jenkins Display Resolution Log](images/lifecycle_01_sarah_display_fix.png)
-(images/lifecycle_02_sarah_display_fix.png)
+![Sarah Jenkins Display Resolution Log](images/lifecycle_02_sarah_display_fix.png)
 
 **Case Study 2: Remote Connectivity & VPN Troubleshooting (Tier 2):**
 ![Marcus Vance Network Resolution Log](images/lifecycle_01_marcus_network_fix.png)
-(images/lifecycle_02_marcus_network_fix.png)
+![Marcus Vance Network Resolution Log](images/lifecycle_02_marcus_network_fix.png)
 
 **Case Study 3: Access Control & IAM Update (Tier 3 Security):**
 ![Elena Rostova Access Resolution Log](images/lifecycle_01_elena_security_fix.png)
-images/lifecycle_02_elena_security_fix.png)
+![Elena Rostova Access Resolution Log](images/lifecycle_02_elena_security_fix.png)
