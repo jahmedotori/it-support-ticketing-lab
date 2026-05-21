@@ -1,5 +1,5 @@
 # it-support-ticketing-lab
-# Enterprise IT Helpdesk & Ticketing Automation Lab & SLA Rules (Zoho Desk)
+# IT Helpdesk & Ticketing Automation Lab & SLA Rules (Zoho Desk)
 
 ## Project Overview
 This lab documents the architectural setup, automation design, and lifecycle management of an enterprise IT Support Helpdesk built within Zoho Desk. It serves as practical proof of Tier 1-3 support triage, SLA enforcement, and technical client communication. By simulating real-world enterprise incident management workflows, this project demonstrates immediate readiness to manage, resolve, and document corporate IT support requests.
